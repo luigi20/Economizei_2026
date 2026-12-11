@@ -1,0 +1,6 @@
+{
+  "name": "Economizei",
+  "description": "Controle financeiro pessoal mês a mês com análise de gastos por categoria, limite ideal baseado na renda e dicas práticas para economizar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
